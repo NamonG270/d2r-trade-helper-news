@@ -1,8 +1,8 @@
 {
-  "version": "1.4",
-  "url": "update-1.4.zip",
-  "sha256": "d9718dbad732b0f1af57715c5c4ead7809269b134fe580ef3bed5c1c51fac557",
-  "signature": "W+B44JdfTjPYK/y8tNEHEUo7Q94tXl6T9a3Jgp+Dbmp0dMIIDn6DTTc3aKLRnFVjpn/N4XOTbheIQLbK6NncDA==",
-  "size": 195669,
-  "notes": "Traderie 업데이트 안내창 자동 닫기 보강"
+  "version": "1.4.1",
+  "url": "update-1.4.1.zip",
+  "sha256": "be94afb152acb14e94848a4ecfeeb7a912cd8a5cd4ea21d3ede44fa372b7d80f",
+  "signature": "f1YWs0ptI08V15QATrG8QSj5Y1JYKIsdIZx3GDGo8yLnR3cZLO+OphumXn6mR4MsygkonY+ZgBEB6KZqyUHRDw==",
+  "size": 196362,
+  "notes": "새 버전 알림 띠를 굵게, 숨쉬는 효과로 개선"
 }
