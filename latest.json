@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "url": "update-1.4.1.zip",
-  "sha256": "be94afb152acb14e94848a4ecfeeb7a912cd8a5cd4ea21d3ede44fa372b7d80f",
-  "signature": "f1YWs0ptI08V15QATrG8QSj5Y1JYKIsdIZx3GDGo8yLnR3cZLO+OphumXn6mR4MsygkonY+ZgBEB6KZqyUHRDw==",
-  "size": 196362,
-  "notes": "새 버전 알림 띠를 굵게, 숨쉬는 효과로 개선"
+  "version": "1.4.2",
+  "url": "update-1.4.2.zip",
+  "sha256": "16ed3107538b685e21a9e1be7a5dc9826077d7b30ba3ec6407bc6ca22a857c34",
+  "signature": "Xmr7ZhnLVbty0cEGdAgOc8K/W/BM91admovRNP9Fzb50qpQ0e/rpWDWypzMCpGdhu8AM8RMzBfFdIWB0jaIpBg==",
+  "size": 197278,
+  "notes": "프로그램 폴더 용량 줄이기"
 }
