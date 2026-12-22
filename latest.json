@@ -1,8 +1,8 @@
 {
-  "version": "1.4.2",
-  "url": "update-1.4.2.zip",
-  "sha256": "16ed3107538b685e21a9e1be7a5dc9826077d7b30ba3ec6407bc6ca22a857c34",
-  "signature": "Xmr7ZhnLVbty0cEGdAgOc8K/W/BM91admovRNP9Fzb50qpQ0e/rpWDWypzMCpGdhu8AM8RMzBfFdIWB0jaIpBg==",
-  "size": 197278,
-  "notes": "프로그램 폴더 용량 줄이기"
+  "version": "2.0",
+  "url": "update-2.0.zip",
+  "sha256": "1ba6c844b6912501f493a285e7a49cfdcafc67a298548fd8668e159d7a2aaa22",
+  "signature": "o/PNhbN0msApPKz5i7Ugugd8n+rLE8T0TNSdfYW9IdXI2hcJzcGrzdAKghUqDAkNTY4wo47SLk9mxPg9PY3+Bg==",
+  "size": 200563,
+  "notes": "아이템 분석은 이제 무료 Gemini 키가 필요해요 · 용량 대폭 감소 · 트레더리 개선"
 }
