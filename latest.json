@@ -1,8 +1,8 @@
 {
-  "version": "2.0",
-  "url": "update-2.0.zip",
-  "sha256": "1ba6c844b6912501f493a285e7a49cfdcafc67a298548fd8668e159d7a2aaa22",
-  "signature": "o/PNhbN0msApPKz5i7Ugugd8n+rLE8T0TNSdfYW9IdXI2hcJzcGrzdAKghUqDAkNTY4wo47SLk9mxPg9PY3+Bg==",
-  "size": 200563,
-  "notes": "아이템 분석은 이제 무료 Gemini 키가 필요해요 · 용량 대폭 감소 · 트레더리 개선"
+  "version": "2.0.1",
+  "url": "update-2.0.1.zip",
+  "sha256": "a556f6861d3feb5c608a3810a0cfd6e7098fba15d930f48e39c573be5c5f8fa4",
+  "signature": "av4j6NxdxYWI91Km8kS2lYcCJnmMBg4ftoT1olRaoaKJTn6CcyV/cXUC68ckHP53FI4dF7DU8je941N3+udXDg==",
+  "size": 198796,
+  "notes": "아이템매니아 재등록 안정화"
 }
