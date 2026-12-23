@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
-  "url": "update-2.0.2.zip",
-  "sha256": "705585799f35c79e9b31a60a74a5825368ff3fdb403cae3195ac6728c2bfa861",
-  "signature": "TAV/UuKjRMLEhH64N3h0lXHTivhT4Z2gSwGKjTNMlWVhtZ+0hXCgvj4nK2bQifcnqBm+YV1RDqAonPIwdYi5Ag==",
-  "size": 199717,
-  "notes": "아이템매니아 재등록 확인 수정, 글자 크기 키움"
+  "version": "2.0.3",
+  "url": "update-2.0.3.zip",
+  "sha256": "9d236e184eef8b72e77d94f3222d91e0a6b4ae4045a79e8f3321feea2692f040",
+  "signature": "kfRt4ncVEsuI3GQ7KIasZrbEetfdpNQ97CyXFc78TyIySsx8r/5k8+0DH1Pu3ndMiqoX5dlElMBDgSMVCwdyAQ==",
+  "size": 200343,
+  "notes": "플레이노트 시간 초과 복구"
 }
