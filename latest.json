@@ -1,8 +1,8 @@
 {
   "version": "2.0.1",
   "url": "update-2.0.1.zip",
-  "sha256": "a556f6861d3feb5c608a3810a0cfd6e7098fba15d930f48e39c573be5c5f8fa4",
-  "signature": "av4j6NxdxYWI91Km8kS2lYcCJnmMBg4ftoT1olRaoaKJTn6CcyV/cXUC68ckHP53FI4dF7DU8je941N3+udXDg==",
+  "sha256": "50c9d024ee0e8a71bb7cfd910012f3b0894b7bf73f980b0b5914daa6dca59b08",
+  "signature": "JSSQdKjpFhY/8ZLUNSMCme1nAthZ9ua9su+SUVDDziOkrDB3JGKVSAyiyOfHO2uqDQaYZnbVmdLODB2UCXM4Bg==",
   "size": 198796,
   "notes": "아이템매니아 재등록 안정화"
 }
