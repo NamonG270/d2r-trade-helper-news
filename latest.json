@@ -1,8 +1,8 @@
 {
-  "version": "2.0.4",
-  "url": "update-2.0.4.zip",
-  "sha256": "66833258848be95de59de5dda342f3f1758ef8346a7b303575102adfa315f279",
-  "signature": "/lP6emrpx9LWQxXg+j6LnxUa6IjMvCB3+JFLP+fNqtBUTPm2DhOKF2tqoqb38jMyYmtn+bJ8YrULP0DK71ufCw==",
-  "size": 201119,
-  "notes": "트레더리 초기 화면클릭 수정"
+  "version": "2.0.5",
+  "url": "update-2.0.5.zip",
+  "sha256": "e51810eae9fe225e26383d955dd995f53beeaf631af50c648f91f4784962f863",
+  "signature": "XYTz2FoeNdskcN71iLN4Mt6Qh8TO4BgpJ5Jgbikv+YrmPv3jIqi0ATsoatskAEZ370pcYB/Lz7Vt3cjOHSbJAA==",
+  "size": 203622,
+  "notes": "트레더리 로직 수정, 문구 수정, 임시파일 삭제버튼"
 }
