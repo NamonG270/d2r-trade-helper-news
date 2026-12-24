@@ -1,8 +1,8 @@
 {
-  "version": "2.0.5",
-  "url": "update-2.0.5.zip",
-  "sha256": "e51810eae9fe225e26383d955dd995f53beeaf631af50c648f91f4784962f863",
-  "signature": "XYTz2FoeNdskcN71iLN4Mt6Qh8TO4BgpJ5Jgbikv+YrmPv3jIqi0ATsoatskAEZ370pcYB/Lz7Vt3cjOHSbJAA==",
-  "size": 203622,
-  "notes": "트레더리 로직 수정, 문구 수정, 임시파일 삭제버튼"
+  "version": "2.0.6",
+  "url": "update-2.0.6.zip",
+  "sha256": "c6940fbdb746087ea19bcd01f82df0155ff79c32dd83d56c21d349ef22e9d5c4",
+  "signature": "DbPBn4UfDgC91rYScOzk/Kw+GSXu8+R7et/Kkd67Lnx5K/MVWuFNihog3aiWN6zmsF2TEGUezx8A7/PCmjZBDA==",
+  "size": 203644,
+  "notes": "문구수정"
 }
