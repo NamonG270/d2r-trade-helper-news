@@ -1,8 +1,8 @@
 {
-  "version": "2.0.3",
-  "url": "update-2.0.3.zip",
-  "sha256": "9d236e184eef8b72e77d94f3222d91e0a6b4ae4045a79e8f3321feea2692f040",
-  "signature": "kfRt4ncVEsuI3GQ7KIasZrbEetfdpNQ97CyXFc78TyIySsx8r/5k8+0DH1Pu3ndMiqoX5dlElMBDgSMVCwdyAQ==",
-  "size": 200343,
-  "notes": "플레이노트 시간 초과 복구"
+  "version": "2.0.4",
+  "url": "update-2.0.4.zip",
+  "sha256": "66833258848be95de59de5dda342f3f1758ef8346a7b303575102adfa315f279",
+  "signature": "/lP6emrpx9LWQxXg+j6LnxUa6IjMvCB3+JFLP+fNqtBUTPm2DhOKF2tqoqb38jMyYmtn+bJ8YrULP0DK71ufCw==",
+  "size": 201119,
+  "notes": "트레더리 초기 화면클릭 수정"
 }
