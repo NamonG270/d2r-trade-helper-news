@@ -1,8 +1,8 @@
 {
-  "version": "2.0.6",
-  "url": "update-2.0.6.zip",
-  "sha256": "c6940fbdb746087ea19bcd01f82df0155ff79c32dd83d56c21d349ef22e9d5c4",
-  "signature": "DbPBn4UfDgC91rYScOzk/Kw+GSXu8+R7et/Kkd67Lnx5K/MVWuFNihog3aiWN6zmsF2TEGUezx8A7/PCmjZBDA==",
-  "size": 203644,
-  "notes": "문구수정"
+  "version": "2.0.7",
+  "url": "update-2.0.7.zip",
+  "sha256": "4f29cc58b66926c3042c68f5894fe2146e4a7f4e47bb2bd5d98ff57b12fff029",
+  "signature": "FdNIkhwDUFceXzxjgQongjL3mE9+yZzWYuV3lIWr6NKY5unC2iv9jqd/csFtyOHAM5FEipMZDuOUiDrhsNwuDw==",
+  "size": 203783,
+  "notes": "플레이노트 작동방식 수정"
 }
